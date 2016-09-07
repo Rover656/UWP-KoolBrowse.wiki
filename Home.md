@@ -10,3 +10,7 @@ KoolBrowse is a little program I have built to learn how to make UWP apps
 
 # Changelog
 See [Releases](http://github.com/Rover656/UWP-KoolBrowse/releases)
+
+# Another Languages
+
+[Spanish](https://github.com/Rover656/UWP-KoolBrowse/wiki/Kool-Browse-en-espa%C3%B1ol)
