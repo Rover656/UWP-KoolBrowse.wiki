@@ -12,4 +12,4 @@ KoolBrowse es un pequeño programa que he construido para aprender como se hacen
 
 # Historia de versiones
 
-Vease [Lista de versiones (En inglés)](http://github.com/Rover656/UWP-KoolBrowse/releases)
+Véase [Lista de versiones (En inglés)](http://github.com/Rover656/UWP-KoolBrowse/releases)
