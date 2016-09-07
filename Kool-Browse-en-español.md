@@ -2,7 +2,7 @@ Bienvenido a la wiki de KoolBrowse
 
 # Acerca de
 
-KoolBrowse es un pequeño programa la he construido para aprender como se hacen las aplicaciones UWP
+KoolBrowse es un pequeño programa que he construido para aprender como se hacen las aplicaciones UWP ~Rover656
 
 # Funciones
 
