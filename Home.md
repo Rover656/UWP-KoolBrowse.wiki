@@ -9,4 +9,4 @@ KoolBrowse is a little program I have built to learn how to make UWP apps
 * Search and Short Urls
 
 # Changelog
-See [Releases](http://github.com/Rover656/UWP-KoolBrowser/releases)
+See [Releases](http://github.com/Rover656/UWP-KoolBrowse/releases)
