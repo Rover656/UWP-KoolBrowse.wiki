@@ -1,4 +1,4 @@
 # Jobs:
 
 ## Release 1.0.1.0
-- cooming soon!
+- now available, get it now in releases
